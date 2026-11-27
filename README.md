@@ -5,7 +5,7 @@
 [![Scikit-Learn](https://img.shields.io/badge/library-Scikit--Learn-yellow.svg)](https://scikit-learn.org/)
 [![UFES](https://img.shields.io/badge/UFES-CCENS-red.svg)](https://ccens.ufes.br/)
 
-Repositório oficial de código-fonte da monografia de Conclusão de Curso (TCC) em **Sistemas de Informação** da **Universidade Federal do Espírito Santo (UFES)**, Centro de Ciências Exatas, Naturais e da Saúde (CCENS).
+Repositório de código-fonte da monografia de Conclusão de Curso (TCC) em **Sistemas de Informação** da **Universidade Federal do Espírito Santo (UFES)**.
 
 * **Autor:** Erik Estevam Martins Rodrigues Oliveira
 * **Orientador:** Prof. Dr. Jacson Rodrigues Correia da Silva
@@ -13,7 +13,7 @@ Repositório oficial de código-fonte da monografia de Conclusão de Curso (TCC)
 
 ---
 
-## 📌 Visão Geral do Projeto
+## Visão Geral do Projeto
 
 No varejo de moda, o ciclo de vida curto dos produtos, a volatilidade de preferências do consumidor e a forte sazonalidade impõem elevada incerteza ao planejamento da produção e à gestão de estoque. Sistemas corporativos de gestão integrada (ERP) frequentemente recorrem a heurísticas estáticas de médias móveis, gerando rupturas frequentes de estoque ou excessos que exigem liquidações agressivas.
 
@@ -28,10 +28,10 @@ Este trabalho propõe, implementa e avalia um pipeline computacional de previsã
 
 ---
 
-## 🏗️ Arquitetura do Pipeline
+## Arquitetura do Pipeline
 
 ```text
-[ERP Corporativo (Firebird)] ──► [Extração e Saneamento SQL]
+[ERP (Firebird)] ──► [Extração e Saneamento SQL]
                                          │
 [INMET Clima (BDMEP)]         ──► [Camada Semântica & Views (SQLite)]
                                          │
@@ -56,7 +56,7 @@ Este trabalho propõe, implementa e avalia um pipeline computacional de previsã
 
 ---
 
-## 📁 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```text
 .
@@ -81,26 +81,8 @@ Este trabalho propõe, implementa e avalia um pipeline computacional de previsã
 
 ---
 
-## 🚀 Como Executar
 
-### 1. Pré-requisitos
-* Python 3.10 ou superior
-* Sistema operacional Linux ou Windows (testado em Ubuntu 22.04/24.04 LTS)
-
-### 2. Configuração do Ambiente
-
-Clone o repositório e configure o ambiente virtual:
-
-```bash
-git clone https://github.com/erikestevam/previsao-de-demanda.git
-cd previsao-de-demanda
-
-python3 -m venv .venv
-source .venv/bin/activate  # No Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-### 3. Execução dos Pipelines
+### Execução dos Pipelines
 
 1. **Construção das Visões Analíticas (SQLite):**
    ```bash
@@ -124,7 +106,7 @@ pip install -r requirements.txt
 
 ---
 
-## 📊 Métricas de Avaliação Empregadas
+## Métricas de Avaliação
 
 Os modelos foram comparados com base nas seguintes métricas formais:
 * **MAE (Mean Absolute Error):** Desvio médio absoluto na unidade de peças físicas.
@@ -132,14 +114,6 @@ Os modelos foram comparados com base nas seguintes métricas formais:
 * **WMAPE (Weighted Mean Absolute Percentage Error):** Erro percentual ponderado pelo volume total, robusto a séries intermitentes com demanda nula.
 * **Viés Percentual (Bias):** Identificação de tendências sistemáticas de subestimação (risco de ruptura) ou superestimação (risco de sobreestoque).
 
----
 
-## 🔒 Privacidade e Sigilo de Dados
 
-Em conformidade com as diretrizes de privacidade e sigilo comercial da empresa parceira cedente dos dados transacionais, os arquivos de dados brutos do ERP, bancos SQLite e cadastros com identificadores comerciais proprietários foram anonimizados e não estão versionados publicamente neste repositório. O código disponibilizado contém a implementação algorítmica integral, os esquemas relacionais das visões e as rotinas de pré-processamento para replicação metodológica.
 
----
-
-## 📄 Licença
-
-Este projeto é desenvolvido para fins acadêmicos e científicos sob a licença MIT. Consulte o arquivo `LICENSE` para mais detalhes.

@@ -1,0 +1,51 @@
+# Ambientes virtuais e caches do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+.venv*/
+.graphify-venv/
+*.egg-info/
+dist/
+build/
+
+# Bancos de dados e dumps relacionais (Privacidade e sigilo empresarial)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sql
+*.sql.gz
+database/
+Dados*/
+dados*/
+
+# Arquivos de dados brutos e planilhas
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Pacotes compactados e binários pesados
+*.zip
+*.tar*
+*.deb
+*.pdf
+
+# Pastas de dados brutos, outputs e ferramentas auxiliares
+Inmet/
+DTB_2023/
+csv/
+output/
+outputs/
+metadata/
+WEAR/
+powerbi*/
+graphify*/
+simulado*/
+orientações/
+bsc-monografia-tcc-ccomp*/
+.tmp/
+tmp/
+.graphify*
